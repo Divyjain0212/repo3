@@ -1,4 +1,4 @@
 {
   "app": "test-app",
-  "payment": "paypal"
+  "payment": ["paypal", "stripe"]
 }
